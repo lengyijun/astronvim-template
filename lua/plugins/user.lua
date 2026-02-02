@@ -1,5 +1,3 @@
-if true then return {} end -- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
-
 -- You can also add or configure plugins by creating files in this `plugins/` folder
 -- PLEASE REMOVE THE EXAMPLES YOU HAVE NO INTEREST IN BEFORE ENABLING THIS FILE
 -- Here are some examples:
@@ -24,19 +22,15 @@ return {
     opts = {
       dashboard = {
         preset = {
-          header = table.concat({
-            " █████  ███████ ████████ ██████   ██████ ",
-            "██   ██ ██         ██    ██   ██ ██    ██",
-            "███████ ███████    ██    ██████  ██    ██",
-            "██   ██      ██    ██    ██   ██ ██    ██",
-            "██   ██ ███████    ██    ██   ██  ██████ ",
-            "",
-            "███    ██ ██    ██ ██ ███    ███",
-            "████   ██ ██    ██ ██ ████  ████",
-            "██ ██  ██ ██    ██ ██ ██ ████ ██",
-            "██  ██ ██  ██  ██  ██ ██  ██  ██",
-            "██   ████   ████   ██ ██      ██",
-          }, "\n"),
+          keys = {
+            { key = "n", action = "<Leader>n",  desc = "New File  " },
+            { key = "0", action = "<Leader>fO", desc = "Recents in current folder" },
+            { key = "r", action = "<Leader>fo", desc = "Recents  " },
+            { key = "f", action = "<Leader>ff", desc = "Find File  " },
+            { key = "w", action = "<Leader>fw", desc = "Find Word  " },
+            { key = "'", action = "<Leader>f'", desc = "Bookmarks  " },
+            { key = "s", action = "<Leader>Sl", desc = "Last Session  " },
+          },
         },
       },
     },
