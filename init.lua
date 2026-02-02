@@ -23,5 +23,17 @@ if not pcall(require, "lazy") then
   vim.cmd.quit()
 end
 
+-- Delete all lines matching the current line
+-- Usage: Position cursor on a line and type 'dl' in normal mode
+vim.keymap.set('n', 'dl', function()
+  local current_line = vim.fn.getline('.')
+  local escaped_line = vim.fn.escape(current_line, '/\\')
+  vim.cmd('g/\\V' .. escaped_line .. '/d')
+end, { 
+  desc = 'Delete all lines matching current line',
+  noremap = true,
+  silent = true 
+})
+
 require "lazy_setup"
 require "polish"
