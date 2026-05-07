@@ -35,5 +35,10 @@ end, {
   silent = true 
 })
 
+vim.opt.tabstop = 2
+vim.opt.shiftwidth = 2
+vim.opt.expandtab = false  -- use actual tab characters
+vim.opt.softtabstop = 2
+
 require "lazy_setup"
 require "polish"
